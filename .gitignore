@@ -1,0 +1,13 @@
+node_modules/
+.DS_Store
+*.log
+
+# Backend
+backend/dist/
+backend/data/
+backend/.env*
+
+# Frontend
+frontend/.next/
+frontend/out/
+frontend/.env*
